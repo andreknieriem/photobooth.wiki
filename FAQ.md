@@ -152,6 +152,7 @@ If you access Photobooth on your Raspberry Pi you could use a Raspberry Pi Camer
   - Preview by "device cam" will always use the camera of the device where Photobooth get opened in a Browser (e.g. on a tablet it will always show the tablet camera while on a smartphone it will always show the smartphone camera instead)!
   - Secure origin or exception required!
     - [Prefer Secure Origins For Powerful New Features](https://medium.com/@Carmichaelize/enabling-the-microphone-camera-in-chrome-for-local-unsecure-origins-9c90c3149339)
+     (e.g. if you access Photobooth on your Pi using a Raspberry Camera open Photobooth via `127.0.0.1` or via `localhost`)
     - [Enabling the Microphone/Camera in Chrome for (Local) Unsecure Origins](https://www.chromium.org/Home/chromium-security/prefer-secure-origins-for-powerful-new-features)
   - Admin panel config *"Device cam takes picture"* can be used to take a picture from this preview instead using gphoto / digicamcontrol / raspistill.
 
