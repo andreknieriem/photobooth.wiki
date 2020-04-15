@@ -144,7 +144,7 @@ If you are using LightDM as display manager, you can edit `/etc/lightdm/lightdm.
 ### How to disable the blank screen on Raspberry Pi (Raspbian)?
 You can follow the instructions [here](https://www.geeks3d.com/hacklab/20160108/how-to-disable-the-blank-screen-on-raspberry-pi-raspbian/) to disable the blank screen.
 
-# Preview by device cam
+### Preview by device cam
 If you access Photobooth on your Raspberry Pi you could use a Raspberry Pi Camera. Raspberry Pi Camera will be detected as "device cam".
   - Admin panel config "See preview by device cam": `true`
 
