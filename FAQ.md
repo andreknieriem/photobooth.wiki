@@ -14,7 +14,7 @@ Enable camera support using the `raspi-config` program you will have used when y
 
 Use the cursor keys to select and open Interfacing Options, and then select Camera and follow the prompt to enable the camera.
 
-No you need to allow the webserver to use `raspistill`. You need add the webserver user to video group and reboot once:
+Now you need to allow the webserver to use `raspistill`. You need add the webserver user to video group and reboot once:
 ```
 sudo gpasswd -a www-data video
 reboot
