@@ -1,4 +1,12 @@
-# Photobooth-Wiki
+# Photobooth v3+
+
+Photobooth v3 and newer can be found at [https://photoboothproject.github.io/](https://photoboothproject.github.io/)
+
+
+
+# Discontinued
+
+## Photobooth v2 Wiki
 
 A Photobooth webinterface for Raspberry Pi and Windows.
 
